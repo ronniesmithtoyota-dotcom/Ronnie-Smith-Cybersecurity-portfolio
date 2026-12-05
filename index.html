@@ -22,14 +22,14 @@
 
   <header id="home">
     <h1>Ronnie Smith</h1>
-    <p>Cybersecurity student building hands-on experience in network analysis, threat hunting, vulnerability assessment, and system hardening.</p>
+    <p>Cybersecurity student with hands-on experience in network traffic analysis, SIEM-based threat hunting, vulnerability scanning, system hardening, and incident investigation.</p>
   </header>
 
   <section id="about">
     <h2>About</h2>
     <div class="card">
-      <p>I am a cybersecurity student focused on practical, defensive skills. Through the Cybersecurity Challenge course I am developing experience with real tools and techniques used by security analysts, including packet analysis, SIEM work, vulnerability scanning, and system hardening.</p>
-      <p style="margin-top:1rem;">My goal is to grow into a role where I can help organizations detect, investigate, and reduce risk.</p>
+      <p>I am a cybersecurity student who has completed a full semester of practical, tool-based work focused on defensive security. Through structured labs and investigations I have gained experience identifying malicious network activity, hunting for threats in system logs, interpreting vulnerability scan results, and applying system hardening controls.</p>
+      <p style="margin-top:1rem;">I am comfortable using industry tools such as Wireshark, Splunk, Sysmon, and Nessus, and I understand how these tools support SOC and incident response workflows. My goal is to continue building technical depth while contributing to security teams that protect organizations from real-world threats.</p>
     </div>
   </section>
 
@@ -37,20 +37,28 @@
     <h2>Skills</h2>
     <div class="card-grid">
       <div class="card">
-        <h3>Network Analysis</h3>
-        <p>Wireshark, packet inspection, protocol analysis (DNS, HTTP, FTP), identifying suspicious traffic.</p>
+        <h3>Network Security & Packet Analysis</h3>
+        <p>Wireshark, protocol dissection (DNS, HTTP, FTP, TLS), identifying port scans, brute-force activity, and reconstructing sessions.</p>
       </div>
       <div class="card">
         <h3>SIEM & Threat Hunting</h3>
-        <p>Splunk, log analysis, Sysmon, detecting failed logins, PowerShell activity, and process creation.</p>
+        <p>Splunk, Sysmon, Windows Event Logs, hunting for failed authentications, PowerShell execution, and process creation anomalies.</p>
       </div>
       <div class="card">
         <h3>Vulnerability Management</h3>
-        <p>Nessus Essentials, interpreting scan results, risk-based prioritization.</p>
+        <p>Nessus Essentials, local and network scanning, severity interpretation, risk prioritization, and remediation guidance.</p>
       </div>
       <div class="card">
-        <h3>System Hardening</h3>
-        <p>Windows security controls, firewall, tamper protection, service hardening, password security.</p>
+        <h3>System Hardening & Defense</h3>
+        <p>Windows Security controls, firewall enforcement, Tamper Protection, PUA blocking, service hardening, password security and MFA concepts.</p>
+      </div>
+      <div class="card">
+        <h3>Cryptography & Integrity</h3>
+        <p>SHA-256 hashing, file integrity verification, certificate chain analysis, CRL/OCSP concepts, and selection of appropriate cryptographic controls.</p>
+      </div>
+      <div class="card">
+        <h3>Investigation & Documentation</h3>
+        <p>PCAP analysis, log review, attack storytelling, and clear technical documentation suitable for SOC or academic review.</p>
       </div>
     </div>
   </section>
@@ -58,52 +66,91 @@
   <section id="projects">
     <h2>Projects</h2>
     <div class="card-grid">
+
       <div class="card">
-        <h3>Wireshark Network Analysis</h3>
-        <p>Captured and analyzed live traffic. Filtered by IP, examined TLS, and followed TCP streams.</p>
+        <h3>Wireshark Essentials – Live Traffic Analysis</h3>
+        <p>Installed Wireshark, captured live network traffic, applied display filters (IP, HTTP, TLS), and followed TCP streams to reconstruct communication sessions. Demonstrated ability to interpret the three-pane interface and identify normal versus potentially interesting traffic patterns.</p>
       </div>
+
       <div class="card">
-        <h3>Attack PCAP Investigation</h3>
-        <p>Analyzed port scan and HTTP brute-force PCAPs. Identified attacker and target IPs.</p>
+        <h3>Attack PCAP Analysis – Port Scan & Brute Force</h3>
+        <p>Analyzed provided PCAPs of a port scan and HTTP brute-force attack. Identified attacker and target IP addresses, applied targeted filters, and documented evidence supporting the attack classification. Practiced thinking like an incident responder using network evidence.</p>
       </div>
+
       <div class="card">
-        <h3>Splunk Threat Hunting</h3>
-        <p>Hunted for failed logins, PowerShell activity, and suspicious processes using generated events.</p>
+        <h3>Mini SOC – Sysmon + Splunk</h3>
+        <p>Installed Sysmon with a custom configuration and configured a local Splunk instance to ingest Microsoft-Windows-Sysmon/Operational logs. Generated activity (whoami, process creation) and confirmed events appeared in Splunk searches, validating end-to-end log collection.</p>
       </div>
+
       <div class="card">
-        <h3>Mini SOC (Sysmon + Splunk)</h3>
-        <p>Installed Sysmon and configured Splunk to ingest and search Windows security events.</p>
+        <h3>Threat Hunting with Splunk</h3>
+        <p>Generated system activity and hunted for failed login attempts (Event ID 4625), PowerShell execution, and process creation events. Documented findings and explained why each type of activity is relevant to security monitoring.</p>
       </div>
+
       <div class="card">
-        <h3>Nessus Vulnerability Scan</h3>
-        <p>Ran a local scan and interpreted findings by severity and remediation guidance.</p>
+        <h3>Nessus Vulnerability Scanning</h3>
+        <p>Installed Nessus Essentials, configured a Basic Network Scan targeting localhost, and reviewed results by severity. Selected and interpreted individual findings, including description, solution, and risk information, to practice risk-based analysis.</p>
       </div>
+
       <div class="card">
-        <h3>Windows Hardening</h3>
-        <p>Enabled PUA protection, Tamper Protection, firewall, and reduced attack surface.</p>
+        <h3>Windows System Hardening</h3>
+        <p>Enabled multiple defensive controls on a Windows system: Potentially Unwanted App (PUA) protection, Tamper Protection, Windows Defender Firewall for Private and Public profiles, reduced service attack surface, and enforced automatic screen lock. Documented the risk reduction achieved by each change.</p>
       </div>
+
+      <div class="card">
+        <h3>Password Security & Hashing</h3>
+        <p>Created SHA-256 password hashes and performed a controlled dictionary attack against sample hashes to demonstrate how weak passwords are cracked. Explained why systems store hashes, the value of MFA, and personal strong-password practices.</p>
+      </div>
+
+      <div class="card">
+        <h3>Cryptography in Practice</h3>
+        <p>Compared SHA-256 hashes of original and modified files to demonstrate integrity verification. Analyzed certificate evidence (subject, issuer, validity, chain) and selected appropriate cryptographic controls for common security scenarios.</p>
+      </div>
+
     </div>
-    <p style="margin-top:1.5rem; color:var(--muted);">More projects will be added throughout the semester.</p>
+    <p style="margin-top:1.5rem; color:var(--muted);">These projects represent completed hands-on work from the Cybersecurity Challenge course.</p>
   </section>
 
   <section id="challenge">
     <h2>Cyber Challenge</h2>
     <div class="card">
-      <p>This section will document selected, sanitized experiences from the Cybersecurity Challenge course — including investigations, simulations, and technical exercises.</p>
-      <p style="margin-top:1rem;">Content will be added as the semester progresses.</p>
+      <p>Throughout the Cybersecurity Challenge course I completed a series of practical investigations and technical exercises. Key activities included:</p>
+      <ul style="margin:1rem 0 1rem 1.2rem;">
+        <li>Protocol analysis of DNS, FTP, and HTTP packet captures to identify queries, credentials, file transfers, and server software.</li>
+        <li>SMB share enumeration and access control review using provided credentials.</li>
+        <li>Log analysis of SSH authentication attempts to identify attackers, targeted users, and successful compromises.</li>
+        <li>Multiple Wireshark, Splunk, Nessus, and Windows hardening labs that required both technical execution and written analysis.</li>
+      </ul>
+      <p>These exercises reinforced the ability to examine evidence, form conclusions, and document findings clearly — core skills for entry-level security analyst and SOC roles.</p>
     </div>
   </section>
 
   <section id="resume">
     <h2>Resume</h2>
     <div class="card">
-      <p>Resume will be added here (PDF link or embedded view).</p>
-      <p style="margin-top:1rem; color:var(--muted);">Placeholder — update with your current resume.</p>
+      <h3>Ronnie Smith</h3>
+      <p>Cybersecurity Student</p>
+      <p style="margin-top:0.8rem;"><strong>Education</strong><br>
+      Cybersecurity Challenge Course (Completed)<br>
+      Focus: Network analysis, SIEM, vulnerability management, system hardening</p>
+
+      <p style="margin-top:0.8rem;"><strong>Technical Skills</strong><br>
+      Wireshark · Splunk · Sysmon · Nessus Essentials · Windows Security · Packet Analysis · Log Hunting · Vulnerability Scanning · System Hardening</p>
+
+      <p style="margin-top:0.8rem;"><strong>Relevant Projects</strong><br>
+      See Projects section above for detailed descriptions of completed work.</p>
+
+      <p style="margin-top:1rem; color:var(--muted);">
+        Contact information and a downloadable PDF resume can be added here. Replace this placeholder with your preferred contact details or a link to your resume file.
+      </p>
     </div>
   </section>
 
   <footer>
     <p>Ronnie Smith • Cybersecurity Portfolio • Built with GitHub Pages</p>
+    <p style="margin-top:0.5rem; font-size:0.9rem;">
+      <a href="https://github.com/ronniesmithtoyota-dotcom/Ronnie-Smith-Cybersecurity-portfolio" style="color:var(--accent);">View on GitHub</a>
+    </p>
   </footer>
 
 </body>
