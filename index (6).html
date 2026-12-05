@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ronnie Smith | Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Ronnie Smith</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="hero">
+      <img src="profile.jpg" alt="Ronnie Smith" class="profile-photo">
+      <h1>Ronnie Smith</h1>
+      <p>Cybersecurity Student focused on practical defensive skills — network analysis, threat hunting, vulnerability assessment, and system hardening.</p>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="subtitle">Building hands-on experience in defensive security</p>
+    <p>I have completed a full semester of tool-based labs and investigations. My work includes packet analysis with Wireshark, log hunting in Splunk with Sysmon, vulnerability scanning with Nessus, and applying Windows hardening controls.</p>
+    <p style="margin-top:1rem;">I enjoy examining evidence, identifying patterns, and documenting clear findings. My goal is to continue developing the skills needed for entry-level SOC or security analyst roles.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="subtitle">Hands-on labs and investigations completed this semester</p>
+    <div class="card-grid">
+
+      <div class="card">
+        <img src="workspaceartifactswireshark-1.png" alt="Wireshark" class="project-img">
+        <h3>Wireshark – Live & Attack Traffic</h3>
+        <p>Captured live traffic and analyzed provided PCAPs of port scans and HTTP brute-force attacks. Applied filters, followed TCP streams, and identified attacker and target addresses.</p>
+      </div>
+
+      <div class="card">
+        <img src="workspaceartifactsplunk-soc-2.png" alt="Mini SOC" class="project-img">
+        <h3>Mini SOC – Sysmon + Splunk</h3>
+        <p>Installed Sysmon, configured local Splunk to ingest operational logs, generated activity, and confirmed events appeared in searches.</p>
+      </div>
+
+      <div class="card">
+        <img src="workspaceartifactsthreat-hunt-3.png" alt="Threat hunting" class="project-img">
+        <h3>Threat Hunting with Splunk</h3>
+        <p>Hunted for failed logins (Event ID 4625), PowerShell activity, and process creation events. Documented why each finding matters for monitoring.</p>
+      </div>
+
+      <div class="card">
+        <img src="workspaceartifactsnessus-4.png" alt="Nessus" class="project-img">
+        <h3>Nessus Vulnerability Scan</h3>
+        <p>Ran a local Basic Network Scan, reviewed findings by severity, and interpreted individual results including remediation guidance.</p>
+      </div>
+
+      <div class="card">
+        <img src="workspaceartifactsharding.png" alt="Windows hardening" class="project-img">
+        <h3>Windows System Hardening</h3>
+        <p>Enabled PUA protection, Tamper Protection, firewall for all profiles, reduced service attack surface, and enforced screen lock.</p>
+      </div>
+
+      <div class="card">
+        <img src="workspaceartifactspassword-6.png" alt="Password security" class="project-img">
+        <h3>Password Security & Hashing</h3>
+        <p>Created SHA-256 hashes and demonstrated a controlled dictionary attack against weak passwords. Explained hashing and MFA benefits.</p>
+      </div>
+
+      <div class="card">
+        <img src="workspaceartifactsprotocol-7.png" alt="Protocol analysis" class="project-img">
+        <h3>Protocol Analysis (DNS / FTP / HTTP)</h3>
+        <p>Dissected packet captures to identify query types, credentials, file transfers, server software, and request details.</p>
+      </div>
+
+      <div class="card">
+        <img src="workspaceartifactscrypto-8.png" alt="Cryptography" class="project-img">
+        <h3>Cryptography in Practice</h3>
+        <p>Compared file hashes for integrity verification, analyzed certificate chains, and selected appropriate cryptographic controls for scenarios.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card-grid">
+      <div class="card"><h3>Network Analysis</h3><p>Wireshark, protocol inspection, identifying scans and anomalous traffic</p></div>
+      <div class="card"><h3>SIEM & Hunting</h3><p>Splunk, Sysmon, Windows Event Logs, failed logins, process and PowerShell activity</p></div>
+      <div class="card"><h3>Vulnerability Management</h3><p>Nessus Essentials, severity review, risk interpretation</p></div>
+      <div class="card"><h3>System Hardening</h3><p>Windows Security, firewall, Tamper Protection, service hardening</p></div>
+      <div class="card"><h3>Cryptography</h3><p>SHA-256 hashing, integrity checks, certificate analysis</p></div>
+      <div class="card"><h3>Documentation</h3><p>Clear technical write-ups of findings and attack stories</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Ronnie Smith &bull; Cybersecurity Portfolio &bull; 2026</p>
+  </footer>
+</body>
+</html>
