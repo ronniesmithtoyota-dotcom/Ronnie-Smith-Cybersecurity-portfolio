@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ronnie Smith | Cybersecurity Portfolio</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --bg: #0f1419;
+  --surface: #1a2332;
+  --border: #2d3a4f;
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --accent: #58a6ff;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+nav {
+  position: sticky; top: 0;
+  background: rgba(15, 20, 25, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+nav .logo { font-weight: 700; font-size: 1.25rem; color: var(--accent); }
+nav ul { display: flex; list-style: none; gap: 1.5rem; }
+nav a { color: var(--text); text-decoration: none; }
+nav a:hover { color: var(--accent); }
+header {
+  padding: 4rem 2rem 3rem;
+  text-align: center;
+  background: linear-gradient(180deg, #0f1419 0%, #161d27 100%);
+}
+.profile-photo {
+  width: 140px; height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--accent);
+  margin-bottom: 1.5rem;
+}
+header h1 { font-size: 2.75rem; margin-bottom: 0.75rem; }
+header p { font-size: 1.15rem; color: var(--muted); max-width: 540px; margin: 0 auto; }
+section { max-width: 1100px; margin: 0 auto; padding: 3.5rem 2rem; }
+section h2 { font-size: 1.9rem; margin-bottom: 0.5rem; }
+.subtitle { color: var(--muted); margin-bottom: 2rem; }
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.card:hover { transform: translateY(-4px); border-color: var(--accent); }
+.card h3 { font-size: 1.2rem; margin-bottom: 0.6rem; color: var(--accent); }
+.card p { color: var(--muted); font-size: 0.98rem; }
+.project-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border: 1px solid var(--border);
+}
+footer {
+  text-align: center;
+  padding: 2rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+@media (max-width: 768px) {
+  nav { flex-direction: column; gap: 1rem; }
+  header h1 { font-size: 2.2rem; }
+  .card-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">Ronnie Smith</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+  </ul>
+</nav>
+
+<header>
+  <img src="profile.jpg" alt="Ronnie Smith" class="profile-photo">
+  <h1>Ronnie Smith</h1>
+  <p>Cybersecurity Student focused on practical defensive skills — network analysis, threat hunting, vulnerability assessment, and system hardening.</p>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p class="subtitle">Building hands-on experience in defensive security</p>
+  <p>I have completed a full semester of tool-based labs and investigations. My work includes packet analysis with Wireshark, log hunting in Splunk with Sysmon, vulnerability scanning with Nessus, and applying Windows hardening controls.</p>
+  <p style="margin-top:1rem;">I enjoy examining evidence, identifying patterns, and documenting clear findings. My goal is to continue developing the skills needed for entry-level SOC or security analyst roles.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <p class="subtitle">Hands-on labs and investigations completed this semester</p>
+  <div class="card-grid">
+
+    <div class="card">
+      <img src="workspaceartifactswireshark-1.png" alt="Wireshark" class="project-img">
+      <h3>Wireshark – Live & Attack Traffic</h3>
+      <p>Captured live traffic and analyzed provided PCAPs of port scans and HTTP brute-force attacks. Applied filters, followed TCP streams, and identified attacker and target addresses.</p>
+    </div>
+
+    <div class="card">
+      <img src="workspaceartifactsplunk-soc-2.png" alt="Mini SOC" class="project-img">
+      <h3>Mini SOC – Sysmon + Splunk</h3>
+      <p>Installed Sysmon, configured local Splunk to ingest operational logs, generated activity, and confirmed events appeared in searches.</p>
+    </div>
+
+    <div class="card">
+      <img src="workspaceartifactsthreat-hunt-3.png" alt="Threat hunting" class="project-img">
+      <h3>Threat Hunting with Splunk</h3>
+      <p>Hunted for failed logins (Event ID 4625), PowerShell activity, and process creation events. Documented why each finding matters for monitoring.</p>
+    </div>
+
+    <div class="card">
+      <img src="workspaceartifactsnessus-4.png" alt="Nessus" class="project-img">
+      <h3>Nessus Vulnerability Scan</h3>
+      <p>Ran a local Basic Network Scan, reviewed findings by severity, and interpreted individual results including remediation guidance.</p>
+    </div>
+
+    <div class="card">
+      <img src="workspaceartifactsharding.png" alt="Windows hardening" class="project-img">
+      <h3>Windows System Hardening</h3>
+      <p>Enabled PUA protection, Tamper Protection, firewall for all profiles, reduced service attack surface, and enforced screen lock.</p>
+    </div>
+
+    <div class="card">
+      <img src="workspaceartifactspassword-6.png" alt="Password security" class="project-img">
+      <h3>Password Security & Hashing</h3>
+      <p>Created SHA-256 hashes and demonstrated a controlled dictionary attack against weak passwords. Explained hashing and MFA benefits.</p>
+    </div>
+
+    <div class="card">
+      <img src="workspaceartifactsprotocol-7.png" alt="Protocol analysis" class="project-img">
+      <h3>Protocol Analysis (DNS / FTP / HTTP)</h3>
+      <p>Dissected packet captures to identify query types, credentials, file transfers, server software, and request details.</p>
+    </div>
+
+    <div class="card">
+      <img src="workspaceartifactscrypto-8.png" alt="Cryptography" class="project-img">
+      <h3>Cryptography in Practice</h3>
+      <p>Compared file hashes for integrity verification, analyzed certificate chains, and selected appropriate cryptographic controls for scenarios.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card-grid">
+    <div class="card"><h3>Network Analysis</h3><p>Wireshark, protocol inspection, identifying scans and anomalous traffic</p></div>
+    <div class="card"><h3>SIEM & Hunting</h3><p>Splunk, Sysmon, Windows Event Logs, failed logins, process and PowerShell activity</p></div>
+    <div class="card"><h3>Vulnerability Management</h3><p>Nessus Essentials, severity review, risk interpretation</p></div>
+    <div class="card"><h3>System Hardening</h3><p>Windows Security, firewall, Tamper Protection, service hardening</p></div>
+    <div class="card"><h3>Cryptography</h3><p>SHA-256 hashing, integrity checks, certificate analysis</p></div>
+    <div class="card"><h3>Documentation</h3><p>Clear technical write-ups of findings and attack stories</p></div>
+  </div>
+</section>
+
+<footer>
+  <p>Ronnie Smith &bull; Cybersecurity Portfolio &bull; 2026</p>
+</footer>
+</body>
+</html>
